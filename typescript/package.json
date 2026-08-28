@@ -1,0 +1,22 @@
+{
+  "name": "epsilon-examples-ts",
+  "private": true,
+  "type": "module",
+  "description": "Epsilon TypeScript examples: LangChain tools, Vercel AI SDK tools, Telegram bot",
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@epsilon-exchange/sdk": "^0.1.0",
+    "@langchain/core": "^0.3.0",
+    "ai": "^5.0.0",
+    "grammy": "^1.30.0",
+    "viem": "^2.21.0",
+    "zod": "^3.23.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0"
+  }
+}

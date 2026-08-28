@@ -1,0 +1,4 @@
+# Until the PyPI release lands, install the SDK straight from GitHub:
+#   pip install "epsilon-exchange @ git+https://github.com/alienbase-xyz/EpsilonRobinhood#subdirectory=sdk-python"
+epsilon-exchange
+eth-account>=0.11
