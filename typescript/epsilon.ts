@@ -48,6 +48,7 @@ export async function getQuote(tokenIn: string, tokenOut: string, amountIn: stri
     slippagePpm: 10_000,
     wallet: account?.address ?? '0x0000000000000000000000000000000000000000',
     referrer: REFERRER,
+    orderType: 'limit', // fees are one order-kind × token-class cell; match the submit
   })
   return {
     sell: `${amountIn} ${inMeta.symbol}`,
@@ -80,6 +81,7 @@ export async function placeLimitOrder(p: {
     slippagePpm: 10_000,
     wallet: account.address,
     referrer: REFERRER,
+    orderType: 'limit', // must match the submitted orderType — selects the fee cell
   })
   const signed = await buildAndSignOrder({
     account,

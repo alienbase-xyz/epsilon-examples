@@ -66,6 +66,7 @@ def main() -> int:
     route = client.order_route(
         USDG_ADDRESS, TARGET, amount_in,
         slippage_ppm=SLIPPAGE_PPM, wallet=wallet, referrer=REFERRER,
+        order_type="limit",  # fees are one order-kind × token-class cell; match the submit
     )
     expected_out = int(route["best"]["amountOut"])
     print(f"route: {USD_PER_RUN} USDG -> {format_units(expected_out, target['decimals'])} {target['symbol']}")
